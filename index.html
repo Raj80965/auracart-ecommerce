@@ -3,172 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AuraCart — E-Commerce Web Development Internship</title>
+  <meta http-equiv="refresh" content="0; url=./level-5/index.html" />
+  <title>AuraCart — Modern E-Commerce Store</title>
+  <script>
+    window.location.replace("./level-5/index.html");
+  </script>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      background-color: #f8fafc;
-      color: #0f172a;
-      line-height: 1.6;
-    }
-    .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
-      color: #f8fafc;
-      padding: 48px 20px;
-      border-bottom: 3px solid #0d9488;
-    }
-    .container {
-      max-width: 920px;
-      margin: 0 auto;
-    }
-    .eyebrow {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #5eead4;
-      margin-bottom: 10px;
-    }
-    h1 {
-      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
-      line-height: 1.2;
-      margin-bottom: 12px;
-    }
-    .hero p.lead {
-      color: #cbd5e1;
-      max-width: 640px;
-      margin-bottom: 24px;
-    }
-    .cta-primary {
-      display: inline-block;
-      background-color: #0d9488;
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 700;
-      padding: 12px 22px;
-      border-radius: 8px;
-      transition: background-color 0.2s ease;
-    }
-    .cta-primary:hover {
-      background-color: #0f766e;
-    }
-    main {
-      padding: 40px 20px 56px;
-    }
-    h2 {
-      font-size: 1.35rem;
-      margin-bottom: 16px;
-    }
-    .levels {
+      font-family: "Segoe UI", system-ui, sans-serif;
       display: grid;
-      gap: 14px;
-    }
-    .level-card {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      background-color: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 12px;
-      padding: 18px 20px;
-      text-decoration: none;
-      color: inherit;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
-      transition: border-color 0.2s ease, transform 0.15s ease;
-    }
-    .level-card:hover {
-      border-color: #0d9488;
-      transform: translateY(-2px);
-    }
-    .level-card strong {
-      display: block;
-      font-size: 1.05rem;
-      margin-bottom: 2px;
-    }
-    .level-card span {
-      font-size: 0.9rem;
-      color: #475569;
-    }
-    .badge {
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background-color: #e2e8f0;
-      color: #1e293b;
-      white-space: nowrap;
-    }
-    .badge.final {
-      background-color: #ccfbf1;
-      color: #115e59;
-    }
-    footer {
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f8fafc;
+      color: #0f172a;
       text-align: center;
-      padding: 20px;
-      font-size: 0.88rem;
-      color: #475569;
-      border-top: 1px solid #e2e8f0;
+    }
+    a {
+      color: #0d9488;
+      font-weight: 700;
     }
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="container">
-      <p class="eyebrow">Sysslan IT Solutions — Web Development Internship</p>
-      <h1>AuraCart — Responsive E-Commerce Website</h1>
-      <p class="lead">
-        Built progressively across 5 levels using HTML5, CSS3, and Vanilla JavaScript. Open the final interactive storefront or inspect any milestone level below.
-      </p>
-      <a class="cta-primary" href="./level-5/index.html">Launch Final Store (Level 5) &rarr;</a>
-    </div>
-  </header>
-
-  <main class="container">
-    <h2>All 5 Progressive Levels</h2>
-    <div class="levels">
-      <a class="level-card" href="./level-1/index.html">
-        <div>
-          <strong>Level 1: Website Structure</strong>
-          <span>Semantic HTML5 boilerplate, navigation menu, sample product, and footer.</span>
-        </div>
-        <span class="badge">View Level 1</span>
-      </a>
-      <a class="level-card" href="./level-2/index.html">
-        <div>
-          <strong>Level 2: Website Styling</strong>
-          <span>CSS3 typography, color scheme, card borders, navigation, and footer styling.</span>
-        </div>
-        <span class="badge">View Level 2</span>
-      </a>
-      <a class="level-card" href="./level-3/index.html">
-        <div>
-          <strong>Level 3: Product Display</strong>
-          <span>Multi-product grid with descriptions, category badges, and Add to Cart UI.</span>
-        </div>
-        <span class="badge">View Level 3</span>
-      </a>
-      <a class="level-card" href="./level-4/index.html">
-        <div>
-          <strong>Level 4: Basic Interactivity</strong>
-          <span>JavaScript Add to Cart state &amp; counter, Show/Hide Details, and Contact Form.</span>
-        </div>
-        <span class="badge">View Level 4</span>
-      </a>
-      <a class="level-card" href="./level-5/index.html">
-        <div>
-          <strong>Level 5: Final Responsive Website</strong>
-          <span>Mobile &amp; desktop responsive store with search, sort, variants, reviews, wishlist, cart, coupons, COD checkout, orders &amp; printable invoice.</span>
-        </div>
-        <span class="badge final">Final Store</span>
-      </a>
-    </div>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Raj Rajguru &bull; AuraCart E-Commerce Internship Project</p>
-  </footer>
+  <p>Opening AuraCart Store... <a href="./level-5/index.html">Click here if not redirected</a>.</p>
 </body>
 </html>
-
