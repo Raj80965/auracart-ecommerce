@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg6)" rx="16"/>
+  <circle cx="200" cy="150" r="82" fill="#a5f3fc" opacity="0.45"/>
+  <!-- Frame Top Bar -->
+  <line x1="88" y1="126" x2="312" y2="126" stroke="#0f172a" stroke-width="8" stroke-linecap="round"/>
+  <!-- Left Lens -->
+  <path d="M92 128 L184 128 L176 178 C170 198, 108 198, 98 176 Z" fill="#0d9488" stroke="#0f172a" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Right Lens -->
+  <path d="M216 128 L308 128 L302 176 C292 198, 230 198, 224 178 Z" fill="#0d9488" stroke="#0f172a" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Bridge -->
+  <path d="M184 134 Q200 124 216 134" fill="none" stroke="#0f172a" stroke-width="6"/>
+  <!-- Glare -->
+  <line x1="114" y1="140" x2="132" y2="168" stroke="#ccfbf1" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+  <line x1="238" y1="140" x2="256" y2="168" stroke="#ccfbf1" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+</svg>
+

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraCart — Modern E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Header & Responsive Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>
+          <strong class="brand-name">AuraCart</strong>
+          <small class="tagline">Tech, Apparel &amp; Accessories</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button
+              type="button"
+              id="open-orders-btn"
+              class="nav-orders-btn"
+              aria-haspopup="dialog"
+              aria-controls="orders-drawer"
+            >
+              Orders <span id="orders-count" class="orders-pill">0</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="cart-controls">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle-btn"
+          aria-label="Toggle dark mode"
+          title="Switch Dark / Light theme"
+        >
+          &#9790;
+        </button>
+        <button
+          type="button"
+          id="open-wishlist-btn"
+          class="cart-indicator wishlist-indicator"
+          aria-haspopup="dialog"
+          aria-controls="wishlist-drawer"
+          aria-live="polite"
+        >
+          <span>&#9829; Saved</span>
+          <span id="wishlist-count" class="cart-badge wishlist-badge">0</span>
+        </button>
+        <button
+          type="button"
+          id="open-cart-btn"
+          class="cart-indicator"
+          aria-haspopup="dialog"
+          aria-controls="cart-drawer"
+          aria-live="polite"
+        >
+          <span>Cart</span>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+        <button type="button" id="reset-cart" class="btn-reset" hidden>Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Home Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Curated Everyday Collection</p>
+          <h1>Thoughtful Essentials for Work, Travel &amp; Daily Wear.</h1>
+          <p class="hero-text">
+            Explore durable electronics, organic apparel, and minimalist accessories crafted for modern routines.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn-primary">Shop Collection</a>
+            <a href="#contact" class="btn-secondary">Contact Support</a>
+          </div>
+        </div>
+        <div class="hero-highlights" aria-label="Store highlights">
+          <div class="highlight-item">
+            <strong>Free Shipping</strong>
+            <span>On orders above &#8377;999</span>
+          </div>
+          <div class="highlight-item">
+            <strong>Cash on Delivery</strong>
+            <span>Pay via cash or UPI at doorstep</span>
+          </div>
+          <div class="highlight-item">
+            <strong>7-Day Returns</strong>
+            <span>Hassle-free exchanges</span>
+          </div>
+          <div class="highlight-item">
+            <strong>1-Year Warranty</strong>
+            <span>On all electronics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Products</h2>
+          <p class="section-subtitle">
+            Browse by category, inspect product details, and add items directly to your cart.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="search-box">
+            <label for="search-input" class="sr-only">Search products</label>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search products (e.g. headphones, hoodie, watch)..."
+            />
+          </div>
+
+          <div class="sort-box">
+            <label for="sort-select">Sort:</label>
+            <select id="sort-select">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button type="button" class="filter-btn is-active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Electronics">Electronics</button>
+          <button type="button" class="filter-btn" data-category="Clothing">Clothing</button>
+          <button type="button" class="filter-btn" data-category="Accessories">Accessories</button>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+        <div id="empty-catalog-state" class="empty-catalog" hidden>
+          <p>No products match your search or selected category.</p>
+          <button type="button" id="reset-filters-btn" class="btn-details">Reset Search &amp; Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="contact-intro">
+            Questions about product specs, sizing, or bulk orders? Drop us a message and our support team will reply within 24 hours.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> support@auracart.example</li>
+            <li><strong>Phone:</strong> +91 98765 43210</li>
+            <li><strong>Store Hours:</strong> Mon &ndash; Sat, 9:30 AM &ndash; 7:00 PM IST</li>
+            <li><strong>Address:</strong> 42 Residency Road, Bengaluru 560025</li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Send Message</button>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Store Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>AuraCart</h3>
+        <p>
+          An independent online storefront offering curated electronics, organic apparel, and everyday accessories built for lasting value.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Store Contact</h4>
+        <ul>
+          <li>Email: support@auracart.example</li>
+          <li>Phone: +91 98765 43210</li>
+          <li>Bengaluru, Karnataka, India</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 AuraCart Store. Designed &amp; built for Web Development Internship.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+      <button type="button" id="close-product-modal" class="modal-close" aria-label="Close product details">&times;</button>
+      <div class="modal-grid">
+        <img id="modal-product-img" src="" alt="" class="modal-image" />
+        <div class="modal-content">
+          <span id="modal-product-category" class="category-badge"></span>
+          <h2 id="modal-product-title" class="modal-title"></h2>
+          <p id="modal-product-rating" class="product-rating"></p>
+          <p id="modal-product-price" class="modal-price"></p>
+          <p id="modal-product-desc" class="modal-desc"></p>
+          <div class="modal-variant-block">
+            <span id="modal-variant-label" class="variant-label"></span>
+            <div id="modal-variant-options" class="variant-options"></div>
+          </div>
+          <h3 class="modal-specs-heading">Key Specifications</h3>
+          <ul id="modal-product-specs" class="modal-specs"></ul>
+          <div class="modal-actions">
+            <button type="button" id="modal-add-cart" class="btn-cart">Add to Cart</button>
+            <button type="button" id="modal-wishlist-btn" class="btn-details">&#9825; Save</button>
+            <button type="button" id="modal-open-cart" class="btn-details">View Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-reviews-section">
+        <h3 class="modal-specs-heading">Customer Reviews</h3>
+        <div id="modal-reviews-list" class="reviews-list"></div>
+        <form id="review-form" class="review-form" novalidate>
+          <h4>Write a Review</h4>
+          <div class="review-form-row">
+            <input type="text" id="review-author" placeholder="Your name" required />
+            <select id="review-rating" aria-label="Rating">
+              <option value="5">5 &#9733; Excellent</option>
+              <option value="4">4 &#9733; Very Good</option>
+              <option value="3">3 &#9733; Good</option>
+              <option value="2">2 &#9733; Fair</option>
+              <option value="1">1 &#9733; Poor</option>
+            </select>
+          </div>
+          <textarea id="review-comment" rows="2" placeholder="Share your experience with this product..." required></textarea>
+          <div class="review-form-footer">
+            <p id="review-feedback" class="form-feedback" aria-live="polite"></p>
+            <button type="submit" class="btn-details">Post Review</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div id="cart-drawer" class="drawer-backdrop" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="drawer-header">
+        <h2 id="cart-drawer-title">Saved Cart Items</h2>
+        <button type="button" id="close-cart-btn" class="modal-close" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="shipping-banner">
+        <p id="shipping-progress-text" class="shipping-text"></p>
+        <div class="shipping-track" aria-hidden="true">
+          <div id="shipping-progress-fill" class="shipping-fill"></div>
+        </div>
+      </div>
+      <div id="cart-items-container" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <form id="coupon-form" class="coupon-form">
+          <input
+            type="text"
+            id="coupon-input"
+            placeholder="Promo code (try WELCOME10)"
+            aria-label="Promo code"
+          />
+          <button type="submit" id="apply-coupon-btn" class="btn-coupon">Apply</button>
+          <button type="button" id="remove-coupon-btn" class="btn-coupon-remove" hidden>&times;</button>
+        </form>
+        <p id="coupon-feedback" class="coupon-feedback" aria-live="polite"></p>
+        <div class="cart-summary-row">
+          <span>Items (<span id="drawer-total-items">0</span>)</span>
+          <strong id="drawer-subtotal">&#8377;0</strong>
+        </div>
+        <div id="drawer-discount-row" class="cart-summary-row discount-row" hidden>
+          <span>Discount (<span id="applied-coupon-label"></span>)</span>
+          <strong id="drawer-discount">-&#8377;0</strong>
+        </div>
+        <div class="cart-summary-row">
+          <span>Shipping</span>
+          <strong id="drawer-shipping">&#8377;0</strong>
+        </div>
+        <div class="cart-summary-row total-price-row">
+          <span>Total Payable</span>
+          <strong id="drawer-total-price">&#8377;0</strong>
+        </div>
+        <div class="drawer-actions">
+          <button type="button" id="drawer-clear-btn" class="btn-secondary-dark">Clear Cart</button>
+          <button type="button" id="drawer-checkout-btn" class="btn-primary-full">Proceed to Checkout</button>
+        </div>
+        <p id="checkout-feedback" class="checkout-feedback" aria-live="polite"></p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Slide-Over Wishlist Drawer -->
+  <div id="wishlist-drawer" class="drawer-backdrop" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="wishlist-drawer-title">
+      <div class="drawer-header">
+        <h2 id="wishlist-drawer-title">Saved Wishlist</h2>
+        <button type="button" id="close-wishlist-btn" class="modal-close" aria-label="Close wishlist">&times;</button>
+      </div>
+      <div id="wishlist-items-container" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <button type="button" id="clear-wishlist-btn" class="btn-secondary-dark full-width">Clear Wishlist</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Slide-Over Orders History Drawer -->
+  <div id="orders-drawer" class="drawer-backdrop" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="orders-drawer-title">
+      <div class="drawer-header">
+        <h2 id="orders-drawer-title">My Orders</h2>
+        <button type="button" id="close-orders-btn" class="modal-close" aria-label="Close orders">&times;</button>
+      </div>
+      <div id="orders-list-container" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <button type="button" id="clear-orders-btn" class="btn-secondary-dark full-width">Clear Order History</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Checkout & Order Confirmation Modal -->
+  <div id="checkout-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+      <button type="button" id="close-checkout-modal" class="modal-close" aria-label="Close checkout">&times;</button>
+
+      <div id="checkout-form-view">
+        <h2 id="checkout-modal-title" class="modal-title">Express Checkout</h2>
+        <p class="modal-desc">Review your payable amount and enter delivery details to generate your order receipt.</p>
+        <div class="checkout-total-pill">
+          <span>Payable Total:</span>
+          <strong id="checkout-payable-total">&#8377;0</strong>
+        </div>
+
+        <form id="checkout-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="checkout-name">Full Name</label>
+            <input type="text" id="checkout-name" placeholder="Raj Rajguru" required />
+          </div>
+          <div class="form-group">
+            <label for="checkout-phone">Mobile Number</label>
+            <input type="tel" id="checkout-phone" placeholder="10-digit mobile number" required />
+          </div>
+          <div class="form-group">
+            <label for="checkout-address">Delivery Address &amp; PIN</label>
+            <textarea id="checkout-address" rows="2" placeholder="House/Street, City, PIN Code" required></textarea>
+          </div>
+          <div class="form-group">
+            <label>Payment Method</label>
+            <div class="payment-options">
+              <label class="payment-chip"><input type="radio" name="paymentMethod" value="UPI (GPay / PhonePe)" checked /> UPI</label>
+              <label class="payment-chip"><input type="radio" name="paymentMethod" value="Credit / Debit Card" /> Card</label>
+              <label class="payment-chip"><input type="radio" name="paymentMethod" value="Cash on Delivery" /> Cash on Delivery</label>
+            </div>
+            <p id="payment-method-note" class="payment-note" aria-live="polite"></p>
+          </div>
+          <p id="checkout-form-error" class="form-feedback error" aria-live="polite"></p>
+          <button type="submit" id="place-order-btn" class="btn-primary-full">Place Order</button>
+        </form>
+      </div>
+
+      <div id="order-receipt-view" hidden>
+        <div class="receipt-badge">&#10003; Order Confirmed</div>
+        <h2 class="modal-title">Thank you for your order!</h2>
+        <p class="modal-desc">Order ID: <strong id="receipt-order-id"></strong></p>
+        <div id="receipt-details" class="receipt-box"></div>
+        <div class="receipt-actions-grid">
+          <button type="button" id="receipt-print-btn" class="btn-secondary-dark">Print / Save Invoice</button>
+          <button type="button" id="receipt-view-orders-btn" class="btn-secondary-dark">View Orders</button>
+          <button type="button" id="receipt-done-btn" class="btn-primary-full">Continue Shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Printable Invoice (Visible only during print / Save as PDF) -->
+  <section id="printable-invoice" class="printable-invoice" aria-hidden="true"></section>
+
+  <!-- Toast Notification -->
+  <div id="cart-toast" class="cart-toast" role="status" aria-live="polite" hidden>
+    <span id="toast-message"></span>
+    <button type="button" id="toast-view-cart" class="toast-link">View Cart</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

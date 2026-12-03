@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg3)" rx="16"/>
+  <circle cx="200" cy="155" r="85" fill="#fcd34d" opacity="0.4"/>
+  <!-- Hoodie Sleeves & Torso -->
+  <path d="M148 92 L95 148 L116 172 L145 142 L145 236 L255 236 L255 142 L284 172 L305 148 L252 92 Z" fill="#0f766e"/>
+  <!-- Hood -->
+  <path d="M160 92 C160 54, 240 54, 240 92 C230 112, 170 112, 160 92 Z" fill="#115e59"/>
+  <path d="M174 92 C178 68, 222 68, 226 92" fill="none" stroke="#042f2e" stroke-width="4"/>
+  <!-- Drawstrings -->
+  <line x1="188" y1="106" x2="188" y2="138" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+  <line x1="212" y1="106" x2="212" y2="138" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+  <!-- Front Pocket -->
+  <path d="M168 176 L232 176 L242 214 L158 214 Z" fill="#134e4a" rx="6"/>
+  <!-- Hem Ribbing -->
+  <rect x="145" y="226" width="110" height="12" rx="4" fill="#115e59"/>
+</svg>
+

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg1)" rx="16"/>
+  <circle cx="200" cy="155" r="85" fill="#99f6e4" opacity="0.45"/>
+  <!-- Headband -->
+  <path d="M120 155 C120 88, 280 88, 280 155" fill="none" stroke="#0f172a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M136 140 C140 98, 260 98, 264 140" fill="none" stroke="#0d9488" stroke-width="6" stroke-linecap="round"/>
+  <!-- Left Ear Cup -->
+  <rect x="104" y="142" width="32" height="68" rx="14" fill="#1e293b"/>
+  <rect x="128" y="148" width="12" height="56" rx="6" fill="#0d9488"/>
+  <!-- Right Ear Cup -->
+  <rect x="264" y="142" width="32" height="68" rx="14" fill="#1e293b"/>
+  <rect x="260" y="148" width="12" height="56" rx="6" fill="#0d9488"/>
+  <!-- Sound waves -->
+  <path d="M84 162 Q74 176 84 190" fill="none" stroke="#0d9488" stroke-width="3" stroke-linecap="round"/>
+  <path d="M316 162 Q326 176 316 190" fill="none" stroke="#0d9488" stroke-width="3" stroke-linecap="round"/>
+</svg>
+

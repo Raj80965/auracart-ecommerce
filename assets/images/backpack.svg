@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef2f2"/>
+      <stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg5)" rx="16"/>
+  <circle cx="200" cy="155" r="85" fill="#fecaca" opacity="0.45"/>
+  <!-- Top Handle -->
+  <path d="M174 78 C174 56, 226 56, 226 78" fill="none" stroke="#0f172a" stroke-width="10" stroke-linecap="round"/>
+  <!-- Backpack Main Body -->
+  <rect x="132" y="76" width="136" height="162" rx="32" fill="#1e293b"/>
+  <!-- Accent Flap -->
+  <path d="M132 126 L268 126 L268 108 C268 88, 250 76, 232 76 L168 76 C150 76, 132 88, 132 108 Z" fill="#334155"/>
+  <!-- Front Zipper Pocket -->
+  <rect x="150" y="148" width="100" height="72" rx="14" fill="#0f172a"/>
+  <line x1="164" y1="164" x2="236" y2="164" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+  <rect x="195" y="160" width="10" height="12" rx="2" fill="#f8fafc"/>
+</svg>
+

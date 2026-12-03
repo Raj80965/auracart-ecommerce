@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraCart — Interactive Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="home" class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>AuraCart</h1>
+        <p class="tagline">Curated Tech, Apparel &amp; Accessories</p>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="cart-indicator" aria-live="polite">
+        Cart: <span id="cart-count" class="cart-badge">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="products" class="products-section">
+      <div class="section-header">
+        <h2 class="section-title">Explore Our Products</h2>
+        <p class="section-subtitle">Click &ldquo;Show Details&rdquo; for specs or &ldquo;Add to Cart&rdquo; to update your cart count.</p>
+      </div>
+
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <article class="product-card">
+          <span class="category-badge badge-electronics">Electronics</span>
+          <img src="../assets/images/headphones.svg" alt="Studio Wireless Headphones" class="product-image" />
+          <div class="product-body">
+            <h3 class="product-name">Studio Wireless Headphones</h3>
+            <p class="product-description">Rich acoustic sound with active noise isolation and 20-hour battery life.</p>
+            <button type="button" class="btn-details" aria-expanded="false">Show Details</button>
+            <div class="product-details" hidden>
+              <ul>
+                <li>Bluetooth 5.3 low-latency connection</li>
+                <li>USB-C fast charging (10 min = 3 hrs)</li>
+                <li>1-year manufacturer warranty</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">&#8377;2,499</p>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <span class="category-badge badge-electronics">Electronics</span>
+          <img src="../assets/images/smartwatch.svg" alt="Smart Fitness Watch" class="product-image" />
+          <div class="product-body">
+            <h3 class="product-name">Smart Fitness Watch</h3>
+            <p class="product-description">AMOLED display with heart-rate tracking, step counter, and 7-day battery.</p>
+            <button type="button" class="btn-details" aria-expanded="false">Show Details</button>
+            <div class="product-details" hidden>
+              <ul>
+                <li>IP68 water and dust resistant</li>
+                <li>24/7 heart rate &amp; sleep monitor</li>
+                <li>Compatible with Android &amp; iOS</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">&#8377;3,299</p>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card">
+          <span class="category-badge badge-clothing">Clothing</span>
+          <img src="../assets/images/hoodie.svg" alt="Organic Cotton Hoodie" class="product-image" />
+          <div class="product-body">
+            <h3 class="product-name">Organic Cotton Hoodie</h3>
+            <p class="product-description">Heavyweight 320 GSM brushed fleece hoodie designed for all-day comfort.</p>
+            <button type="button" class="btn-details" aria-expanded="false">Show Details</button>
+            <div class="product-details" hidden>
+              <ul>
+                <li>100% GOTS-certified organic cotton</li>
+                <li>Pre-shrunk relaxed fit (Sizes S&ndash;XXL)</li>
+                <li>Reinforced kangaroo pocket</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">&#8377;1,499</p>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card">
+          <span class="category-badge badge-clothing">Clothing</span>
+          <img src="../assets/images/tshirt.svg" alt="Minimalist Crewneck Tee" class="product-image" />
+          <div class="product-body">
+            <h3 class="product-name">Minimalist Crewneck Tee</h3>
+            <p class="product-description">Breathable combed cotton t-shirt with a crisp tailored everyday fit.</p>
+            <button type="button" class="btn-details" aria-expanded="false">Show Details</button>
+            <div class="product-details" hidden>
+              <ul>
+                <li>180 GSM soft-wash combed cotton</li>
+                <li>Ribbed crew collar retains shape</li>
+                <li>Machine washable, fade-resistant</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">&#8377;699</p>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card">
+          <span class="category-badge badge-accessories">Accessories</span>
+          <img src="../assets/images/backpack.svg" alt="Everyday Tech Backpack" class="product-image" />
+          <div class="product-body">
+            <h3 class="product-name">Everyday Tech Backpack</h3>
+            <p class="product-description">Water-resistant canvas pack with padded 15-inch laptop sleeve and organizer.</p>
+            <button type="button" class="btn-details" aria-expanded="false">Show Details</button>
+            <div class="product-details" hidden>
+              <ul>
+                <li>22L capacity with 3 compartments</li>
+                <li>Padded ergonomic shoulder straps</li>
+                <li>Hidden anti-theft rear pocket</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">&#8377;1,899</p>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card">
+          <span class="category-badge badge-accessories">Accessories</span>
+          <img src="../assets/images/sunglasses.svg" alt="Polarized Aviator Sunglasses" class="product-image" />
+          <div class="product-body">
+            <h3 class="product-name">Polarized Aviator Sunglasses</h3>
+            <p class="product-description">Lightweight alloy frame with UV400 polarized lenses for glare protection.</p>
+            <button type="button" class="btn-details" aria-expanded="false">Show Details</button>
+            <div class="product-details" hidden>
+              <ul>
+                <li>100% UVA/UVB protection (UV400)</li>
+                <li>Scratch-resistant polarized lenses</li>
+                <li>Includes microfiber pouch &amp; case</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">&#8377;999</p>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-card">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">Have a question about an order or product? Send us a message.</p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Full Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 AuraCart Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
